@@ -1,0 +1,20 @@
+{
+  "name": "sqlalchemy_aurora_data_api",
+  "package": "sqlalchemy-aurora-data-api",
+  "version": "1.0.0",
+  "title": "مكتبة sqlalchemy_aurora_data_api — مكتبة sqlalchemy_aurora_data_api للغة APL للغة APL",
+  "description": "مكتبة sqlalchemy_aurora_data_api للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_aurora_data_api.",
+  "entry": "sqlalchemy_aurora_data_api_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sqlalchemy-aurora-data-api"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqlalchemy_aurora_data_api"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_aurora_data_api"
+}
