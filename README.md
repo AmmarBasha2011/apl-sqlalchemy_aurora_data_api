@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة sqlalchemy_aurora_data_api للغة APL
 
 مكتبة sqlalchemy_aurora_data_api للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sqlalchemy_aurora_data_api`.
